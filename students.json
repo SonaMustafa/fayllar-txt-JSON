@@ -1,0 +1,7 @@
+[
+  {"ad": "Aysel", "qrup": "P-102", "ballar": {"riyaziyyat": 95, "fizika": 88, "informatika": 100}},
+  {"ad": "Murad", "qrup": "P-102", "ballar": {"riyaziyyat": 72, "fizika": 65, "informatika": 80}},
+  {"ad": "Leyla", "qrup": "P-101", "ballar": {"riyaziyyat": 84, "fizika": 91, "informatika": 77}},
+  {"ad": "Elvin", "qrup": "P-101", "ballar": {"riyaziyyat": 48, "fizika": "əlli", "informatika": 60}},
+  {"ad": "Nigar", "qrup": "P-102", "ballar": {"riyaziyyat": 63, "fizika": 70, "informatika": 90}}
+]
