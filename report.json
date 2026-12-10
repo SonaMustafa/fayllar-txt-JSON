@@ -1,0 +1,32 @@
+[
+  {
+    "ad": "Aysel",
+    "orta_bal": 94.33,
+    "qiymət": "A",
+    "status": "keçdi"
+  },
+  {
+    "ad": "Elvin",
+    "orta_bal": 54.0,
+    "qiymət": "E",
+    "status": "keçdi"
+  },
+  {
+    "ad": "Murad",
+    "orta_bal": 72.33,
+    "qiymət": "C",
+    "status": "keçdi"
+  },
+  {
+    "ad": "Nigar",
+    "orta_bal": 74.33,
+    "qiymət": "C",
+    "status": "keçdi"
+  },
+  {
+    "ad": "Leyla",
+    "orta_bal": 84.0,
+    "qiymət": "B",
+    "status": "keçdi"
+  }
+]
